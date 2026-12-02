@@ -1,7 +1,7 @@
 {
     "name": "@salesforce/lwc-dev-mobile-core",
     "description": "Core module supporting Salesforce CLI mobile extension plug-ins",
-    "version": "4.0.0-alpha.18",
+    "version": "4.0.0-alpha.19",
     "author": {
         "name": "Meisam Seyed Aliroteh",
         "email": "maliroteh@salesforce.com",
@@ -39,7 +39,7 @@
     "o11yUploadEndpoint": "https://794testsite.my.site.com/byolwr/webruntime/log/metrics",
     "productFeatureId": "aJCEE0000000mGf4AI",
     "dependencies": {
-        "@oclif/core": "^5.0.0",
+        "@oclif/core": "^5.1.15",
         "@salesforce/core": "^9.5.0",
         "@salesforce/sf-plugins-core": "^13.0.9",
         "@salesforce/ts-types": "^3.2.4",
@@ -53,7 +53,7 @@
     "devDependencies": {
         "@oclif/plugin-command-snapshot": "^6.0.2",
         "@salesforce/cli-plugins-testkit": "^5.3.96",
-        "@salesforce/dev-scripts": "^13.0.2",
+        "@salesforce/dev-scripts": "^15.0.1",
         "@salesforce/ts-sinon": "1.4.45",
         "@types/chai": "^5.2.3",
         "@types/mocha": "^10.0.10",
@@ -65,7 +65,7 @@
         "eslint": "^10.16.0",
         "eslint-config-salesforce-typescript": "^7.0.10",
         "eslint-plugin-sf-plugin": "^3.0.4",
-        "oclif": "^6.0.2",
+        "oclif": "^6.0.19",
         "shx": "0.4.0",
         "ts-node": "^10.9.2",
         "typescript": "^6.0.3"
